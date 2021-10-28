@@ -1,0 +1,51 @@
+# Plotting the output of a Principal Components Analysis in R with 'plotly'
+
+We conducted a PCA on a .vcf file in TASSEL, and copied the first 5 Principal Components into a MS excel spreadsheet
+
+Then, we saved as a '.csv' file so we can import into R
+
+## Read in the data
+```{r}
+tass <- read.csv("Zoe_ISSR_tassel_PCA.csv", header=TRUE)
+```
+## Examine the data
+```{r}
+tass
+```
+
+## Load the plot_ly library
+
+```{r}
+### install.packages("plotly") -- you need to do this part once, the first time you use plotly. This downloads the R program 'plotly'
+library(plotly)
+```
+
+## Set categories for plotting
+
+```{r}
+
+tass$awn[which(tass$awn == 0)] <- 'Awnless'
+tass$awn[which(tass$awn == 1)] <- 'Awned'
+
+## set "awn" categories, which in R we call a 'factor' 
+tass$awn <- as.factor(tass$awn)
+```
+
+## Now, define the X, Y, and Z axes for plotting
+
+```{r}
+fig <- plot_ly(tass, x = ~pc1, y = ~pc2, z = ~pc3, color = ~awn, colors = c('blue', 'red'), text = tass$accession)
+## add markers (categories) for plotting
+fig <- fig %>% add_markers()
+
+fig <- fig %>% layout(scene = list(xaxis = list(title = 'PC 1'),
+								   yaxis = list(title = 'PC 2'),
+								   zaxis = list(title = 'PC 3')))
+```
+
+## Plot the figure!
+```{r}
+fig
+```
+
+## You can mouse/scroll over each point to identify the sample. Can you find your sample?
