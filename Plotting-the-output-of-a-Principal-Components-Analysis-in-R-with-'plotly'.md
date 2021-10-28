@@ -13,6 +13,8 @@ setwd("E:/2021_Cam_genome_skim/angsd_out")
 Or, click the drop down menu 'Session > Set working Directory > Choose directory...' 
 
 ## Read in the data
+[https://github.com/barrettlab/data_files_tutorials/blob/main/Zoe_ISSR_tassel_PCA.csv](Data file with PC scores and names of individual samples)
+
 ```{r}
 tass <- read.csv("Zoe_ISSR_tassel_PCA.csv", header=TRUE)
 ```
