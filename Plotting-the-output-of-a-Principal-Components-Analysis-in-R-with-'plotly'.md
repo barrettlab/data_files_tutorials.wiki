@@ -47,6 +47,6 @@ fig <- fig %>% layout(scene = list(xaxis = list(title = 'PC 1'),
 ```{r}
 fig
 ```
-
+![PCA plot](https://github.com/barrettlab/data_files_tutorials/blob/main/PCA_plotly_stiltgrass_awns.png)
 
 ## You can mouse/scroll over each point to identify the sample. Can you find your sample?
