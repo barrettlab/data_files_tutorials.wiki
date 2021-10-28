@@ -48,4 +48,5 @@ fig <- fig %>% layout(scene = list(xaxis = list(title = 'PC 1'),
 fig
 ```
 
+
 ## You can mouse/scroll over each point to identify the sample. Can you find your sample?
