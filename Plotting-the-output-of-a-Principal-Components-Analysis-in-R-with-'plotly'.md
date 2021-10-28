@@ -4,6 +4,14 @@ We conducted a PCA on a .vcf file in TASSEL, and copied the first 5 Principal Co
 
 Then, we saved as a '.csv' file so we can import into R
 
+First, open Rstudio and set your working directory to where you store your data
+
+```{r}
+setwd("E:/2021_Cam_genome_skim/angsd_out")
+```
+
+Or, click the drop down menu 'Session > Set working Directory > Choose directory...' 
+
 ## Read in the data
 ```{r}
 tass <- read.csv("Zoe_ISSR_tassel_PCA.csv", header=TRUE)
