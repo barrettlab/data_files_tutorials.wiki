@@ -14,7 +14,7 @@ Or, click the drop down menu 'Session > Set working Directory > Choose directory
 
 ## Read in the data
 
-[https://github.com/barrettlab/data_files_tutorials/blob/main/Zoe_ISSR_tassel_PCA.csv](Data file with PC scores and names of individual samples)
+[Data file with PC scores and names of individual samples](https://github.com/barrettlab/data_files_tutorials/blob/26a899035d86224e5c00ed6bf81d27de06c05e9d/Zoe_ISSR_tassel_PCA.csv)
 
 ```{r}
 tass <- read.csv("Zoe_ISSR_tassel_PCA.csv", header=TRUE)
