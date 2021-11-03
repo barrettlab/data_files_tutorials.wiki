@@ -17,6 +17,8 @@ Read in data as .csv file
 ```{r}
 aflp <- read.csv("JS_aflpcap_pca.csv",header=TRUE)
 ```
+[Data file with PC scores and names of individual samples](https://github.com/barrettlab/data_files_tutorials/blob/main/JS_aflpcap_pca.csv)
+
 Create the plot with ggplot2
 
 ```{r}
