@@ -30,4 +30,4 @@ p+geom_point(aes(color=awn,size=3)) +
 scale_color_manual(values=c("red","blue")) +
 geom_text_repel()
 ```
-[[PCA plot]](https://github.com/barrettlab/data_files_tutorials/blob/main/Js_aflp_pca.png)
+![PCA plot](https://github.com/barrettlab/data_files_tutorials/blob/main/Js_aflp_pca.png)
